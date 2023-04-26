@@ -19,10 +19,10 @@
 ### Lone worker safety
 
   - Especially important for small IXPs
-  - Every DC has different procedures
+   - Every DC has different procedures (security patrols etc.)
   - Locating personnel within the site
-  - Beacons (Eddystone etc.) system for devices to locate personnel
-  - Needs to be the same in every site
+   - Beacons (Eddystone etc.) system for devices to locate personnel
+  - Needs to be the same or compatible in every site
 
 ## Process
 
