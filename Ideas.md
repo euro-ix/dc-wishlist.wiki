@@ -8,7 +8,7 @@
 - **Gaps** in the process
   - Not notified when a new crossconnect has been installed (Customer doesn't always tell us either)
   - Allows customers to order the wrong thing (wrong port, wrong connector type...)
-  - If "A" and does not cancel the crossconnect, **hard** for us to know about/get DC to cancel it
+  - If "A" end does not cancel the crossconnect, **hard** for us to know about/get DC to cancel it
 - Error-prone
 - "I hate it"
 
