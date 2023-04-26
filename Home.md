@@ -8,6 +8,10 @@
   - To join this channel, [click this link](https://mattermost.nog.fi/euro-ix-forum/channels/data-centre-wish-list)
   - If you're not registered at the Euro-IX Mattermost yet: [Sign up here](https://mattermost.nog.fi/signup_user_complete/?id=i7fs75nyzprh3kcpz89xyuc8rh) first.
 
+## Ideas
+
+Read and contribute to the current [[Ideas|ideas]]
+
 ## About
 
 
